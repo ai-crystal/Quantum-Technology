@@ -124,3 +124,11 @@
   - [第 14 章　设备无关与半设备无关协议](/books/network/chapters/ch14.md)
   - [第 15 章　网络之上能跑什么](/books/network/chapters/ch15.md)
   - [下载 PDF](/output/v6-network.pdf)
+
+- **下载**
+  - [第一册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v1-intro.pdf)
+  - [第二册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v2-foundations.pdf)
+  - [第三册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v3-computing.pdf)
+  - [第四册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v4-devices.pdf)
+  - [第五册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v5-qec.pdf)
+  - [第六册 PDF](https://ai-crystal.github.io/Quantum-Technology/output/v6-network.pdf)
